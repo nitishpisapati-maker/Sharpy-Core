@@ -1,0 +1,11 @@
+site_name: Sharpy Core
+site_description: Local-first file indexing and search for Python applications
+docs_dir: docs
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - Architecture: architecture.md
+  - API: api.md
+  - Privacy: privacy.md
+  - Benchmarking: benchmarking.md

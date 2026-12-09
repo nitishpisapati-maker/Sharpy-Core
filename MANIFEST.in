@@ -1,0 +1,5 @@
+include README.md
+include LICENSE-CHOICE-PENDING.md
+recursive-include docs *.md
+recursive-include examples *.py *.md *.html *.txt
+recursive-include benchmarks *.py *.md

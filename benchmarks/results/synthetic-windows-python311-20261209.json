@@ -1,0 +1,32 @@
+{
+  "benchmark": "synthetic-markdown-fts5-v1",
+  "python": "3.11.4",
+  "sqlite": "3.42.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "files_requested": 1000,
+  "files_indexed": 1000,
+  "files_unchanged_second_scan": 1000,
+  "corpus_bytes": 634248,
+  "indexing_seconds": 16.87445,
+  "indexing_files_per_second": 59.261,
+  "incremental_scan_seconds": 5.090596,
+  "search_queries": [
+    "cobalt meadow",
+    "topic-7",
+    "synthetic full text",
+    "reference number 31",
+    "research topic"
+  ],
+  "search_latency_seconds": [
+    0.006985,
+    0.003965,
+    0.007073,
+    0.003046,
+    0.006596
+  ],
+  "search_latency_median_seconds": 0.006596,
+  "python_tracemalloc_peak_bytes_during_initial_index": 1764976,
+  "index_database_bytes": 2703360,
+  "indexed_files_in_stats": 1000,
+  "notes": "Synthetic small Markdown files; not an OCR, large-PDF, or every-hardware benchmark."
+}
